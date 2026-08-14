@@ -1,0 +1,3 @@
+rootProject.name = 'shorturl'
+
+include 'krj-common', 'krj-mapping'
